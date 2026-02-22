@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.png">
+    <title>Procedural terrain</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-terrain">
+            <div class="loader-mountain"></div>
+            <div class="loader-mountain loader-mountain-2"></div>
+            <div class="loader-mountain loader-mountain-3"></div>
+            <div class="loader-water"></div>
+            <div class="loader-trees">
+                <div class="loader-tree"></div>
+                <div class="loader-tree"></div>
+                <div class="loader-tree"></div>
+            </div>
+        </div>
+        <div class="loader-progress">
+            <div class="loader-progress-bar"></div>
+        </div>
+        <div class="loader-text">Loading terrain...</div>
+        <div class="loader-percent">0%</div>
+    </div>
+
+    <canvas class="webgl"></canvas>
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
